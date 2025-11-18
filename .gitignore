@@ -1,0 +1,8 @@
+﻿backend/myenv/
+myenv/
+frontend/node_modules/
+__pycache__/
+*.pyc
+key.json
+.env
+.vscode/
